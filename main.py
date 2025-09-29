@@ -12,10 +12,6 @@ def show_message(event):
     # Clear the output div first
     document.querySelector("#output").innerText = ""
 
-    # ✅ Check if any field is blank
-if not name or not age or not school or not hobbies or not pronouns or not motto:
-    display("please input data", target="output")
-else:
     # Multiline message using input values
     message = f"""👤 Student Profile
     Name   : {name}
@@ -32,5 +28,6 @@ else:
     """
 
     display(message, target="output")
+
 
 
